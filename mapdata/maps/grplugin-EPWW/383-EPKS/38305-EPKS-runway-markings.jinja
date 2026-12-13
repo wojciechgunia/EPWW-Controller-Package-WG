@@ -15,6 +15,6 @@ AIRPORT:EPKS,EPWW
 FOLDER:Airport Layout
 ACTIVE:1
 
-{% for name, geom in data.epbc_kml['RWY Markings FIG'].items() %}
+{% for name, geom in data.epks_kml['RWY Markings FIG'].items() %}
     {{- geom | to_poly(name, 'runway-marking') }}
 {% endfor %}
