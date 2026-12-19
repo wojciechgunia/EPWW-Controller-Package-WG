@@ -145,6 +145,11 @@ type = "kml"
 source = "kml/EPOD.kml"
 root = "EPOD"
 
+[data.epok_kml]
+type = "kml"
+source = "kml/EPOK.kml"
+root = "EPOK"
+
 [data.eppg_kml]
 type = "kml"
 source = "kml/EPPG.kml"
