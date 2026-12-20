@@ -1,0 +1,9 @@
+MAP:TWY A, C CLSD
+AIRPORT:EPKN,EPWW
+FOLDER:Airport Layout
+COLOR:closure
+FONTSIZE:=:15
+
+{% for name, geom in data.epkn_kml['Closed'].items() %}
+    {{- geom | to_poly(name, 'closure') }}
+{% endfor %}
