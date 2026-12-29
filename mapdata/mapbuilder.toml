@@ -100,6 +100,11 @@ type = "kml"
 source = "kml/EPLB.kml"
 root = "EPLB"
 
+[data.eplk_kml]
+type = "kml"
+source = "kml/EPLK.kml"
+root = "EPLK"
+
 [data.epll_kml]
 type = "kml"
 source = "kml/EPLL.kml"
